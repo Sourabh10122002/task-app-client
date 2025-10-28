@@ -137,6 +137,12 @@ export default function LoginPage() {
                 'Sign in'
               )}
             </button>
+            <p className="mt-2 text-sm text-center text-gray-600">
+              Use admin@admin.com to login as admin
+            </p>
+            <p className="mt-2 text-sm text-center text-gray-600">
+              Use admin1 to login as password
+            </p>
           </div>
         </form>
       </div>
