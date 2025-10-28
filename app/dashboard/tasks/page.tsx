@@ -199,7 +199,6 @@ export default function TasksPage() {
             </button>
           </div>
 
-          {/* Filters */}
           <div className="bg-white p-4 rounded-lg shadow-sm border">
             <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
               <div className="relative">
@@ -247,7 +246,6 @@ export default function TasksPage() {
             </div>
           </div>
 
-          {/* Tasks List */}
           <div className="bg-white shadow-sm rounded-lg border">
             {loading ? (
               <div className="p-8 text-center">
@@ -324,7 +322,6 @@ export default function TasksPage() {
               </div>
             )}
 
-            {/* Pagination */}
             {totalPages > 1 && (
               <div className="px-6 py-3 border-t border-gray-200">
                 <div className="flex items-center justify-between">
@@ -351,7 +348,6 @@ export default function TasksPage() {
           </div>
         </div>
 
-        {/* Task Modal */}
         {showModal && (
           <div className="fixed inset-0 bg-gray-600 bg-opacity-50 overflow-y-auto h-full w-full z-50">
             <div className="relative top-20 mx-auto p-5 border w-96 shadow-lg rounded-md bg-white">

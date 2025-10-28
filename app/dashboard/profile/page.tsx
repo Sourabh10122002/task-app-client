@@ -85,7 +85,6 @@ export default function ProfilePage() {
     <ProtectedRoute>
       <DashboardLayout>
         <div className="max-w-4xl mx-auto space-y-6">
-          {/* Header */}
           <div className="bg-white rounded-lg shadow-sm border p-6">
             <div className="flex items-center space-x-4">
               <div className="h-16 w-16 rounded-full bg-primary-600 flex items-center justify-center">
@@ -103,7 +102,6 @@ export default function ProfilePage() {
             </div>
           </div>
 
-          {/* Tabs */}
           <div className="bg-white rounded-lg shadow-sm border">
             <div className="border-b border-gray-200">
               <nav className="-mb-px flex space-x-8 px-6">
@@ -314,7 +312,6 @@ export default function ProfilePage() {
             </div>
           </div>
 
-          {/* Account Stats */}
           <div className="bg-white rounded-lg shadow-sm border p-6">
             <h3 className="text-lg font-medium text-gray-900 mb-4">Account Information</h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

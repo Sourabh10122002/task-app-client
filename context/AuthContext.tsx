@@ -48,7 +48,6 @@ export const AuthProvider: React.FC<AuthProviderProps> = ({ children }) => {
 
   const isAuthenticated = !!user;
 
-  // Check if user is authenticated on app load
   useEffect(() => {
     const checkAuth = async () => {
       const token = Cookies.get('token');
@@ -84,9 +83,8 @@ export const AuthProvider: React.FC<AuthProviderProps> = ({ children }) => {
       if (response.data.success) {
         const { token, user: userData } = response.data;
         
-        // Store token in cookie
         Cookies.set('token', token, { 
-          expires: 7, // 7 days
+          expires: 7,
           secure: process.env.NODE_ENV === 'production',
           sameSite: 'strict'
         });
@@ -114,9 +112,8 @@ export const AuthProvider: React.FC<AuthProviderProps> = ({ children }) => {
       if (response.data.success) {
         const { token, user: userData } = response.data;
         
-        // Store token in cookie
         Cookies.set('token', token, { 
-          expires: 7, // 7 days
+          expires: 7,
           secure: process.env.NODE_ENV === 'production',
           sameSite: 'strict'
         });

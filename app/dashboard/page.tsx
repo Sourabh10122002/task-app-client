@@ -50,11 +50,9 @@ export default function Dashboard() {
     try {
       setLoading(true);
       
-      // Fetch tasks to calculate stats
       const tasksResponse = await api.get('/tasks?limit=100');
       const tasks = tasksResponse.data.tasks || [];
       
-      // Calculate stats
       const now = new Date();
       const taskStats = {
         total: tasks.length,
@@ -68,7 +66,6 @@ export default function Dashboard() {
       
       setStats(taskStats);
       
-      // Get recent tasks (last 5)
       const recent = tasks
         .sort((a: any, b: any) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime())
         .slice(0, 5);
@@ -135,7 +132,6 @@ export default function Dashboard() {
     <ProtectedRoute>
       <DashboardLayout>
         <div className="space-y-6">
-          {/* Welcome Section */}
           <div className="bg-white rounded-lg shadow-sm border p-6">
             <div className="flex items-center justify-between">
               <div>
@@ -158,7 +154,6 @@ export default function Dashboard() {
             </div>
           </div>
 
-          {/* Stats Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="bg-white p-6 rounded-lg shadow-sm border">
               <div className="flex items-center">
@@ -209,7 +204,6 @@ export default function Dashboard() {
             </div>
           </div>
 
-          {/* Recent Tasks */}
           <div className="bg-white rounded-lg shadow-sm border">
             <div className="px-6 py-4 border-b border-gray-200">
               <div className="flex items-center justify-between">
